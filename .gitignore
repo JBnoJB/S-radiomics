@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.zip
+*_output/
+clean_3d_output*/
+fractal_clean_3d_output/
+clean_3d_output_total_*/
+multi_seg_output/
+hessian_seg_output/
+Hessian/
+HessianSubs/
+Fractal/
+FractalSubs/
+TopoFeatures/
+*.csv
+*.html
